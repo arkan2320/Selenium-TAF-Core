@@ -39,7 +39,7 @@ A powerful, scalable, and highly maintainable Test Automation Framework built fr
  ┃ ┗ 📜 *.properties      # Environment, Browser, and Log configurations
  ┗ 📜 testng.xml          # Main execution suite
 ```
-##🛠️ Prerequisites
+## 🛠️ Prerequisites
 Before you begin, ensure you have met the following requirements:
 
 JDK 11+ installed.
@@ -48,7 +48,7 @@ Maven installed and configured.
 
 Your favorite IDE (IntelliJ IDEA / Eclipse).
 
-##🚀 How to Run the Tests
+## 🚀 How to Run the Tests
 Option 1: Using IDE (TestNG XML)
 Navigate to the root directory.
 
@@ -63,7 +63,7 @@ Bash
 mvn clean test
 
 
-##📊 Viewing the Allure Report
+## 📊 Viewing the Allure Report
 The framework is configured to build and open the Allure report automatically upon test suite completion.
 
 If you need to open it manually, navigate to:
